@@ -1,0 +1,63 @@
+[
+    {
+        "id" : 1 ,
+        "profile" : "https://i.pinimg.com/1200x/f2/d6/46/f2d64676a8a06afbcd15270ec9312415.jpg",
+        "name" : "Burger" ,
+        "description" : "A delicious beef burger with lettuce, tomato, and cheese" ,
+        "price" : 8.99
+    },{
+        "id" : 2,
+        "profile" : "https://i.pinimg.com/736x/46/9f/76/469f76eb738dd6c1991dd89b9489d897.jpg" ,
+        "name" : "Pizza" ,
+        "description" : "A slice of cheesy pizza topped with pepperoni and mushrooms" ,
+        "price" : 2.99
+    },{
+        "id" : 3,
+        "profile" : "https://i.pinimg.com/736x/9f/cb/9b/9fcb9b8f380571199a450d5fb3e47ad6.jpg",
+        "name" : "French Fries" ,
+        "description" :  "Crispy golden fries served with ketchup" ,
+        "price" : 2.99
+    },{
+        "id" : 4,
+        "profile" : "https://i.pinimg.com/736x/f7/1d/fb/f71dfb142e81328b4b319477efd05d7c.jpg",
+        "name" : "KFC 12 Piece Bucket" ,
+        "description" :  "A bucket of 12 pieces of crispy fried chicken" ,
+        "price" : 22.99
+    },{
+        "id" : 5 ,
+        "profile" : "https://i.pinimg.com/736x/ee/69/fb/ee69fbb142457a3d176f1201f7b38873.jpg",
+        "name" : "Coke",
+        "description" : "a can of coke" ,
+        "price" : 2.99
+    },{
+        "id" : 6,
+        "profile" : "https://i.pinimg.com/1200x/41/b9/bc/41b9bc4bc70d48aa7ffab1fefca846a1.jpg",
+        "name" : "Chicken Nuggets",
+        "description" :  "6 Pieces of crispy chicken nuggets" ,
+        "price" : 5.29
+    },{
+       "id" : 7,
+        "profile" : "https://i.pinimg.com/736x/53/1c/bd/531cbdea3784b4dcb214f289314426d7.jpg",
+        "name" : "Chicken Sandwich",
+        "description" : "A grilled chicken sandwich with lettuce and mayo" ,
+        "price" :  7.99
+    },{
+        "id" : 8,
+        "profile" : "https://i.pinimg.com/736x/02/b8/ca/02b8ca2246793d1f7d556009a2ad2c55.jpg",
+        "name" : "Hot Dog",
+        "description" : "A classic hot dog with mustard and relish" ,
+        "price" : 3.99
+    },{
+        "id" : 9,
+        "profile" : "https://i.pinimg.com/736x/7a/b7/40/7ab74019d3f71d1655fd36315c8dc4c0.jpg",
+        "name" : "Set 1",
+        "description" : "A combo meal with a burger, fries, and a drink" ,
+        "price" : 12.99
+    },{
+        "id" : 10,
+        "profile" : "https://i.pinimg.com/736x/31/84/41/3184415a47555bf9debef54f6eb8dc97.jpg",
+        "name" : "Set 2",
+        "description" :  "A combo meal with a burger and a drink",
+        "price" : 9.99,
+    }
+]
